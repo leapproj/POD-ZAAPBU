@@ -1,0 +1,7 @@
+{
+  "name": "ZaapBu POS",
+  "description": "A mobile-first Point of Sale application featuring Google Authentication and secure user wallet generation.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
